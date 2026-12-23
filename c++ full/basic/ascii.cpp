@@ -1,0 +1,9 @@
+#include<iostream>
+using namespace std;
+int main(){
+    char c;
+    cout<<"Enter the a character :";
+    cin>>c;
+    cout<<"Ascii value is :"<<int(c);
+    return 0;
+}
